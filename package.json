@@ -39,7 +39,7 @@
     "@vitest/coverage-v8": "5.0.1",
     "cross-env": "10.1.0",
     "fast-check": "4.10.2",
-    "happy-dom": "20.14.5",
+    "happy-dom": "21.0.4",
     "tiktoken": "1.0.22",
     "tsup": "8.5.1",
     "tsx": "4.23.15",
